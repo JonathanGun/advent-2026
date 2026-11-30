@@ -299,7 +299,9 @@
       "format": "Daily",
       "note": "Opens at midnight in your own time zone. Missed doors stay open.",
       "assumed": false,
-      "done": []
+      "done": [
+        1
+      ]
     },
     {
       "id": "puzzle-square-jp-advent",

@@ -9,7 +9,7 @@ All times are Jakarta time (WIB, UTC+7).
 ## Progress
 
 <!-- progress:start -->
-**0/461** days done · **0/26** events finished
+**1/461** days done · **0/26** events finished
 
 | Event | Category | Dates (WIB) | Release (WIB) | Progress | Status |
 |---|---|---|---|---|---|
@@ -29,7 +29,7 @@ All times are Jakarta time (WIB, UTC+7).
 | [MATH+ Mathekalender](https://www.mathekalender.de/wp/) | Math & chess | Dec 1 – Dec 24 | 22:00 | [0/24](mathekalender/) | ☐ |
 | [C# Advent](https://csadvent.christmas/) | Reading | Dec 1 – Dec 25 | 12:00 | [0/25](csharp-advent/) | ☐ |
 | [F# Advent Calendar](https://sergeytihon.com/fsadvent/) | Reading | Dec 1 – Dec 24 | not stated | [0/24](fsharp-advent/) | ☐ |
-| [GridPuzzles Advent](https://gridpuzzles.app/advent/) | Puzzles | Dec 1 – Dec 24 | 00:00 | [0/24](gridpuzzles-advent/) | ☐ |
+| [GridPuzzles Advent](https://gridpuzzles.app/advent/) | Puzzles | Dec 1 – Dec 24 | 00:00 | [1/24](gridpuzzles-advent/) | 🟨 |
 | [Puzzle Square JP Advent](https://puzsq.logicpuzzle.app/campaign/advent-calendar/2026) * | Puzzles | Dec 1 – Dec 25 | not stated | [0/25](puzzle-square-jp-advent/) | ☐ |
 | [Tryhard Puzzles Advent](https://tryhardpuzzles.com/advent-calendar) | Puzzles | Dec 1 – Dec 24 | 13:00 | [0/24](tryhard-puzzles-advent/) | ☐ |
 | [Holiday Hoopla (Vitamin C Squad)](https://vitamincsquad.com/) | Puzzles | Dec 26 – Dec 31 | — | [0/1](holiday-hoopla/) | ☐ |

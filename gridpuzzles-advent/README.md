@@ -10,4 +10,6 @@ Missed doors stay open.
 
 ## Progress
 
-Nothing yet.
+| Day | Date (WIB) | Time |
+|---|---|---|
+| 1 | Dec 1 | 0:17 |
