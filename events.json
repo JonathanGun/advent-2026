@@ -1,0 +1,455 @@
+{
+  "timezone": "Asia/Jakarta (WIB, UTC+7)",
+  "categories": {
+    "code": "Coding",
+    "sec": "Security / CTF",
+    "ai": "AI & ML",
+    "ops": "DevOps & DB",
+    "puz": "Puzzles",
+    "math": "Math & chess",
+    "read": "Reading"
+  },
+  "events": [
+    {
+      "id": "advent-of-code",
+      "name": "Advent of Code",
+      "url": "https://adventofcode.com/",
+      "category": "code",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 12,
+        "time": "12:00",
+        "parts": 2
+      },
+      "format": "12 days, 2 parts each",
+      "note": "Unlocks at midnight US Eastern. Day count assumed from 2025.",
+      "assumed": true,
+      "done": []
+    },
+    {
+      "id": "ai-advent-challenge",
+      "name": "AI Advent Challenge",
+      "url": "https://aiadventchallenge.com/",
+      "category": "ai",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 25,
+        "time": null,
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Build one useful AI skill each day.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "advent-of-pwn",
+      "name": "Advent of Pwn",
+      "url": "https://pwn.college/advent-of-pwn",
+      "category": "sec",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 12,
+        "time": "07:00",
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "2026 not announced yet; dates follow the 2025 pattern.",
+      "assumed": true,
+      "done": []
+    },
+    {
+      "id": "tryhackme-advent-of-cyber",
+      "name": "TryHackMe Advent of Cyber",
+      "url": "https://tryhackme.com/adventofcyber26",
+      "category": "sec",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": "23:00",
+        "parts": 1
+      },
+      "format": "Daily room",
+      "note": "Beginner-friendly room each day at 4 PM GMT.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "kaggle-santa-2026",
+      "name": "Kaggle Santa 2026",
+      "url": "https://www.kaggle.com/competitions/santa-2026",
+      "category": "ai",
+      "schedule": {
+        "type": "window",
+        "start": null,
+        "end": null,
+        "start_time": null
+      },
+      "format": "Long competition",
+      "note": "Running now. Check the Timeline tab for the final deadline.",
+      "assumed": true,
+      "done": []
+    },
+    {
+      "id": "advent-of-rust",
+      "name": "Advent of Rust",
+      "url": "https://www.rustfinity.com/advent-of-rust",
+      "category": "code",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 25,
+        "time": "12:00",
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Midnight New York time. Missed days stay open.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "sans-holiday-hack",
+      "name": "SANS Holiday Hack Challenge",
+      "url": "https://www.sans.org/cyber-ranges/holiday-hack-challenge",
+      "category": "sec",
+      "schedule": {
+        "type": "window",
+        "start": null,
+        "end": "2027-01-06",
+        "start_time": null
+      },
+      "format": "Open now, all at once",
+      "note": "Reports due Jan 6, 2027 at 18:59 WIB.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "everybody-codes-gridos-2",
+      "name": "Everybody Codes: GridOS Tournament 2",
+      "url": "https://everybody.codes/gridos/2/quests",
+      "category": "code",
+      "schedule": {
+        "type": "dates",
+        "dates": [
+          "2026-12-14",
+          "2026-12-16",
+          "2026-12-18",
+          "2026-12-20",
+          "2026-12-22"
+        ],
+        "time": "06:00"
+      },
+      "format": "Every other day, 5 quests",
+      "note": "GridOS optimisation quests.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "advent-of-devops",
+      "name": "Advent of DevOps",
+      "url": "https://devops-daily.com/advent-of-devops",
+      "category": "ops",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 25,
+        "time": null,
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Giveaway entries close Dec 31.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "advent-of-postgres",
+      "name": "Advent of Postgres",
+      "url": "https://devops-daily.com/advent-of-postgres",
+      "category": "ops",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": "07:00",
+        "parts": 1
+      },
+      "format": "Daily SQL puzzle",
+      "note": "Entries close Dec 31.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "ml-security-advent",
+      "name": "ML Security Advent Calendar",
+      "url": "https://adventcalendar.mlsecurityhub.com/",
+      "category": "sec",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": null,
+        "parts": 1
+      },
+      "format": "Daily email",
+      "note": "5 to 10 minute task by email; needs a sign-up.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "flagvent",
+      "name": "Flagvent",
+      "url": "https://flagvent.org/",
+      "category": "sec",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 25,
+        "time": "07:00",
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Midnight UTC. Day count assumed from 2025.",
+      "assumed": true,
+      "done": []
+    },
+    {
+      "id": "advent-of-chess",
+      "name": "Advent of Chess",
+      "url": "https://www.adventofchess.com/",
+      "category": "math",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": "06:00",
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Midnight CET.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "mathekalender",
+      "name": "MATH+ Mathekalender",
+      "url": "https://www.mathekalender.de/wp/",
+      "category": "math",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": "22:00",
+        "parts": 1
+      },
+      "format": "Daily door",
+      "note": "Door 24 opens at 16:00 WIB. Final deadline Dec 30, 05:59 WIB. Needs a free account.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "csharp-advent",
+      "name": "C# Advent",
+      "url": "https://csadvent.christmas/",
+      "category": "read",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 25,
+        "time": "12:00",
+        "parts": 1
+      },
+      "format": "2 posts a day",
+      "note": "Reading.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "fsharp-advent",
+      "name": "F# Advent Calendar",
+      "url": "https://sergeytihon.com/fsadvent/",
+      "category": "read",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": null,
+        "parts": 1
+      },
+      "format": "Daily post",
+      "note": "Reading.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "gridpuzzles-advent",
+      "name": "GridPuzzles Advent",
+      "url": "https://gridpuzzles.app/advent/",
+      "category": "puz",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": "00:00",
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Opens at midnight in your own time zone. Missed doors stay open.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "puzzle-square-jp-advent",
+      "name": "Puzzle Square JP Advent",
+      "url": "https://puzsq.logicpuzzle.app/campaign/advent-calendar/2026",
+      "category": "puz",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 25,
+        "time": null,
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Dates follow the 2025 pattern.",
+      "assumed": true,
+      "done": []
+    },
+    {
+      "id": "tryhard-puzzles-advent",
+      "name": "Tryhard Puzzles Advent",
+      "url": "https://tryhardpuzzles.com/advent-calendar",
+      "category": "puz",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": "13:00",
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Finish all 24 for a badge.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "holiday-hoopla",
+      "name": "Holiday Hoopla (Vitamin C Squad)",
+      "url": "https://vitamincsquad.com/",
+      "category": "puz",
+      "schedule": {
+        "type": "window",
+        "start": "2026-12-26",
+        "end": "2026-12-31",
+        "start_time": null
+      },
+      "format": "Puzzle hunt",
+      "note": "Beginner-friendly hunt. Start time not stated.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "nye-2026-alphabet-soup",
+      "name": "NYE 2026: Alphabet Soup",
+      "url": "https://puzzlehunt.azurewebsites.net/nye26/play",
+      "category": "puz",
+      "schedule": {
+        "type": "window",
+        "start": "2027-01-01",
+        "end": "2027-01-08",
+        "start_time": "03:31"
+      },
+      "format": "Puzzle hunt",
+      "note": "Solutions go up Jan 8, 04:07 WIB.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "puzzdle-advent-ure",
+      "name": "PUZZDLE Advent-ure",
+      "url": "https://puzzdle.net/hunts/advent-ure",
+      "category": "puz",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 25,
+        "time": "19:00",
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "12 PM UTC.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "ecph-escape-characters",
+      "name": "ECPH3: Escape Characters",
+      "url": "https://ecph.site/",
+      "category": "puz",
+      "schedule": {
+        "type": "window",
+        "start": "2026-12-05",
+        "end": "2026-12-21",
+        "start_time": "01:00"
+      },
+      "format": "Team hunt, about 40 puzzles",
+      "note": "Ends Dec 21 at 12:00 WIB. Hints slow down from Dec 14.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "mathmap-waiting-for-christmas",
+      "name": "MathMap: Waiting for Christmas",
+      "url": "https://mathmap.xyz/courses/advent/",
+      "category": "math",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 24,
+        "time": null,
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Unlocks at midnight; time zone not stated.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "mathmap-waiting-for-new-year",
+      "name": "MathMap: Waiting for New Year",
+      "url": "https://mathmap.xyz/courses/advent/",
+      "category": "math",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-08",
+        "count": 24,
+        "time": null,
+        "parts": 1
+      },
+      "format": "Daily",
+      "note": "Unlocks at midnight; time zone not stated.",
+      "assumed": false,
+      "done": []
+    },
+    {
+      "id": "sadservers-advent",
+      "name": "SadServers Advent",
+      "url": "https://sadservers.com/advent",
+      "category": "ops",
+      "schedule": {
+        "type": "daily",
+        "start": "2026-12-01",
+        "count": 12,
+        "time": null,
+        "parts": 1
+      },
+      "format": "Daily lab",
+      "note": "Linux and DevOps troubleshooting labs.",
+      "assumed": false,
+      "done": []
+    }
+  ]
+}

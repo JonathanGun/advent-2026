@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advent 2026 · Jonathan</title>
+<meta name="description" content="My December 2026 run through advent-style coding, security, DevOps, AI and puzzle challenges.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1412);--ink:light-dark(#14201b,#e8efeb);--mut:light-dark(#5b6b64,#9aaba3);--line:light-dark(#e2e8e5,#26302c);--card:light-dark(#f5f8f6,#161d1a);--pine:light-dark(#0e4d3a,#0b3a2c);--on:#f4fbf7;--now:light-dark(#c8102e,#ff5c72);--done:light-dark(#0e7a52,#3fcf8e)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit}
+header{background:var(--pine);color:var(--on);padding:28px 16px 24px}
+.wrap{max-width:1040px;margin:0 auto}
+h1{margin:0;font-size:clamp(28px,5vw,40px);line-height:1.1}
+header p{margin:6px 0 0;opacity:.85}
+.stats{display:flex;gap:24px;flex-wrap:wrap;margin-top:18px}
+.stat b{display:block;font-size:28px;line-height:1}
+.stat span{font-size:13px;opacity:.8}
+main{padding:20px 16px 48px}
+h2{font-size:20px;margin:28px 0 10px}
+h2 small{font-weight:400;font-size:14px;color:var(--mut);margin-left:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;height:36px;font:500 14px inherit;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+.row{display:grid;grid-template-columns:80px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.tm{font-weight:700;font-size:20px;white-space:nowrap}
+.tm small{display:block;font-weight:400;font-size:12px;color:var(--mut)}
+.sub{color:var(--mut);font-size:14px}
+.pill{font-size:12px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.pill.ok{background:var(--done);border-color:var(--done);color:#fff}
+.pill.soon{color:var(--now);border-color:var(--now)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.ev{background:var(--card);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.ev h3{margin:0;font-size:17px;line-height:1.3}
+.ev h3 a{text-decoration:none}.ev h3 a:hover{text-decoration:underline}
+.ev p{margin:0;font-size:14px;color:var(--mut)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--done)}
+.days{display:flex;flex-wrap:wrap;gap:4px}
+.d{width:26px;height:26px;border-radius:7px;font-size:11px;display:grid;place-items:center;border:1px solid var(--line);color:var(--mut)}
+.d.ok{background:var(--done);border-color:var(--done);color:#fff}
+.d.lock{opacity:.35}
+.d.today{border:2px solid var(--now);color:var(--ink)}
+.empty{padding:14px;border:1px dashed var(--line);border-radius:12px;color:var(--mut)}
+footer{margin-top:36px;font-size:14px;color:var(--mut)}
+@media(max-width:560px){.row{grid-template-columns:64px 1fr}.row .pill{grid-column:2;justify-self:start}.tm{font-size:17px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Advent 2026</h1>
+  <p id="today">December challenges, tracked day by day.</p>
+  <div class="stats" id="stats"></div>
+</div></header>
+<main><div class="wrap">
+  <div class="chips" id="chips"></div>
+  <section id="opens"></section>
+  <h2>All events <small id="count"></small></h2>
+  <div class="grid" id="events"></div>
+  <footer>All times are Jakarta time (WIB, UTC+7). An asterisk means the dates or day count follow last year's pattern. Source: <a href="https://github.com/JonathanGun/advent-2026">github.com/JonathanGun/advent-2026</a>.</footer>
+</div></main>
+<script>
+const COLORS={code:'#3b7be8',sec:'#e0406f',ai:'#9061f9',ops:'#11a394',puz:'#ec8a10',math:'#8a9a12',read:'#7c8794'};
+const DAY=864e5,H=36e5;
+const D=s=>{const[y,m,d]=s.split('-').map(Number);return Date.UTC(y,m-1,d)};
+const iso=ms=>new Date(ms).toISOString().slice(0,10);
+const todayWIB=()=>iso(Date.now()+7*H);
+const at=(date,t)=>{let m=0;if(t){const[a,b]=t.split(':').map(Number);m=a*60+b}return D(date)+m*6e4-7*H};
+const fmt=(s,o)=>new Date(D(s)).toLocaleDateString('en-GB',Object.assign({timeZone:'UTC',day:'numeric',month:'short'},o||{}));
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let CATS={},EV=[],filt=null;
+
+function items(e){
+  const s=e.schedule;
+  if(s.type==='daily')return Array.from({length:s.count},(_,i)=>({n:i+1,date:iso(D(s.start)+i*DAY),t:s.time}));
+  if(s.type==='dates')return s.dates.map((d,i)=>({n:i+1,date:d,t:s.time}));
+  return [{n:1,date:s.start,t:s.start_time,win:true}];
+}
+const done=e=>new Set(e.done||[]);
+const open=it=>!it.date||Date.now()>=at(it.date,it.t);
+function until(ts){const m=Math.round((ts-Date.now())/6e4);if(m<=0)return'';if(m<60)return`in ${m} min`;const h=Math.floor(m/60);return h<24?`in ${h}h ${m%60}m`:`in ${Math.ceil(m/1440)} days`}
+const dot=c=>`<span class="dot" style="background:${COLORS[c]||'#888'}"></span>`;
+const show=e=>!filt||e.category===filt;
+
+function render(){
+  const today=todayWIB();
+  document.getElementById('today').textContent='Today in Jakarta: '+new Date(D(today)).toLocaleDateString('en-GB',{timeZone:'UTC',weekday:'long',day:'numeric',month:'long'});
+  let tot=0,dn=0,fin=0,rel=0,relDone=0;
+  EV.forEach(e=>{const xs=items(e),ds=done(e);tot+=xs.length;dn+=ds.size;if(ds.size>=xs.length)fin++;xs.forEach(it=>{if(open(it)){rel++;if(ds.has(it.n))relDone++}})});
+  document.getElementById('stats').innerHTML=[[`${dn}/${tot}`,'days done'],[`${fin}/${EV.length}`,'events finished'],[`${relDone}/${rel}`,'released so far']].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
+  document.getElementById('chips').innerHTML=`<button class="chip" data-c="" aria-pressed="${!filt}">All</button>`+Object.entries(CATS).map(([k,v])=>`<button class="chip" data-c="${k}" aria-pressed="${filt===k}">${dot(k)}${esc(v)}</button>`).join('');
+
+  const list=[];
+  EV.filter(show).forEach(e=>items(e).forEach(it=>{if(!it.win&&it.date===today)list.push({e,it})}));
+  list.sort((a,b)=>(a.it.t||'99').localeCompare(b.it.t||'99'));
+  const wins=EV.filter(e=>show(e)&&e.schedule.type==='window'&&(!e.schedule.start||e.schedule.start<=today)&&(!e.schedule.end||e.schedule.end>=today));
+  let h=`<h2>Opens today<small>${list.length} release${list.length===1?'':'s'}</small></h2>`;
+  h+=list.length?list.map(({e,it})=>{const ok=done(e).has(it.n),w=until(at(it.date,it.t));return`<div class="row"><div class="tm">${it.t?esc(it.t):'Any time'}${it.t?'':'<small>time not stated</small>'}</div><div><div>${dot(e.category)} <a href="${esc(e.url)}" target="_blank" rel="noopener"><b>${esc(e.name)}</b></a></div><div class="sub">Day ${it.n} of ${items(e).length}</div></div><span class="pill ${ok?'ok':w?'soon':''}">${ok?'Done':w?'Opens '+w:'Open'}</span></div>`}).join(''):'<div class="empty">Nothing opens today in this category.</div>';
+  if(wins.length)h+=`<h2>Open now<small>work on these any time</small></h2>`+wins.map(e=>{const ok=done(e).size>=1;return`<div class="row"><div class="tm">Open<small>${e.schedule.end?'until '+fmt(e.schedule.end):'end not confirmed'}</small></div><div><div>${dot(e.category)} <a href="${esc(e.url)}" target="_blank" rel="noopener"><b>${esc(e.name)}</b></a></div><div class="sub">${esc(e.format)}</div></div><span class="pill ${ok?'ok':''}">${ok?'Finished':'In progress'}</span></div>`}).join('');
+  document.getElementById('opens').innerHTML=h;
+
+  const shown=EV.filter(show);
+  document.getElementById('count').textContent=shown.length+' shown';
+  document.getElementById('events').innerHTML=shown.map(e=>{
+    const xs=items(e),ds=done(e),s=e.schedule;
+    const when=s.type==='window'?`${s.start?fmt(s.start):'Open now'} – ${s.end?fmt(s.end):'end not confirmed'}`:`${fmt(xs[0].date)} – ${fmt(xs[xs.length-1].date)}`;
+    const time=s.type==='window'?(s.start_time?` · starts ${s.start_time}`:''):(s.time?` · ${s.time} WIB`:' · time not stated');
+    const pct=Math.round(ds.size/xs.length*100);
+    const days=xs.length>1?`<div class="days">${xs.map(it=>`<span class="d${ds.has(it.n)?' ok':''}${open(it)?'':' lock'}${it.date===today?' today':''}" title="Day ${it.n}, ${fmt(it.date)}">${it.n}</span>`).join('')}</div>`:'';
+    return`<article class="ev"><div class="sub">${dot(e.category)} ${esc(CATS[e.category]||'')} · ${esc(e.format)}</div>
+      <h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a>${e.assumed?' *':''}</h3>
+      <div class="sub">${esc(when+time)} · <b style="color:var(--ink)">${ds.size}/${xs.length}</b></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>${days}
+      <p>${esc(e.note)}</p>
+      <a class="sub" href="https://github.com/JonathanGun/advent-2026/tree/main/${encodeURIComponent(e.id)}">Notes and solutions →</a></article>`}).join('');
+}
+document.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;filt=b.dataset.c||null;render()});
+fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{CATS=d.categories;EV=d.events;render();setInterval(render,60000)})
+  .catch(()=>{document.getElementById('opens').innerHTML='<div class="empty">Couldn’t load events.json. Open this page from GitHub Pages or a local web server.</div>'});
+</script>
+</body>
+</html>
