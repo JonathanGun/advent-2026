@@ -10,4 +10,6 @@ Midnight CET.
 
 ## Progress
 
-Nothing yet.
+| Day | Date (WIB) | Time |
+|---|---|---|
+| 1 | Dec 1 | |

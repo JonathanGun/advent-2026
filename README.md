@@ -9,7 +9,7 @@ All times are Jakarta time (WIB, UTC+7).
 ## Progress
 
 <!-- progress:start -->
-**1/461** days done · **0/26** events finished
+**3/461** days done · **0/26** events finished
 
 | Event | Category | Dates (WIB) | Release (WIB) | Progress | Status |
 |---|---|---|---|---|---|
@@ -22,10 +22,10 @@ All times are Jakarta time (WIB, UTC+7).
 | [SANS Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) | Security / CTF | Open now – Jan 6, 2027 | — | [0/1](sans-holiday-hack/) | ☐ |
 | [Everybody Codes: GridOS Tournament 2](https://everybody.codes/gridos/2/quests) | Coding | Dec 14, Dec 16, Dec 18, Dec 20, Dec 22 | 06:00 | [0/5](everybody-codes-gridos-2/) | ☐ |
 | [Advent of DevOps](https://devops-daily.com/advent-of-devops) | DevOps & DB | Dec 1 – Dec 25 | not stated | [0/25](advent-of-devops/) | ☐ |
-| [Advent of Postgres](https://devops-daily.com/advent-of-postgres) | DevOps & DB | Dec 1 – Dec 24 | 07:00 | [0/24](advent-of-postgres/) | ☐ |
+| [Advent of Postgres](https://devops-daily.com/advent-of-postgres) | DevOps & DB | Dec 1 – Dec 24 | 07:00 | [1/24](advent-of-postgres/) | 🟨 |
 | [ML Security Advent Calendar](https://adventcalendar.mlsecurityhub.com/) | Security / CTF | Dec 1 – Dec 24 | not stated | [0/24](ml-security-advent/) | ☐ |
 | [Flagvent](https://flagvent.org/) * | Security / CTF | Dec 2 – Dec 26 | 03:00 | [0/25](flagvent/) | ☐ |
-| [Advent of Chess](https://www.adventofchess.com/) | Math & chess | Dec 1 – Dec 24 | 06:00 | [0/24](advent-of-chess/) | ☐ |
+| [Advent of Chess](https://www.adventofchess.com/) | Math & chess | Dec 1 – Dec 24 | 06:00 | [1/24](advent-of-chess/) | 🟨 |
 | [MATH+ Mathekalender](https://www.mathekalender.de/wp/) | Math & chess | Dec 1 – Dec 24 | 22:00 | [0/24](mathekalender/) | ☐ |
 | [C# Advent](https://csadvent.christmas/) | Reading | Dec 1 – Dec 25 | 12:00 | [0/25](csharp-advent/) | ☐ |
 | [F# Advent Calendar](https://sergeytihon.com/fsadvent/) | Reading | Dec 1 – Dec 24 | not stated | [0/24](fsharp-advent/) | ☐ |

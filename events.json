@@ -180,7 +180,9 @@
       "format": "Daily SQL puzzle",
       "note": "Entries close Dec 31.",
       "assumed": false,
-      "done": []
+      "done": [
+        1
+      ]
     },
     {
       "id": "ml-security-advent",
@@ -231,7 +233,9 @@
       "format": "Daily",
       "note": "Midnight CET.",
       "assumed": false,
-      "done": []
+      "done": [
+        1
+      ]
     },
     {
       "id": "mathekalender",

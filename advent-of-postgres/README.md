@@ -10,4 +10,6 @@ Entries close Dec 31.
 
 ## Progress
 
-Nothing yet.
+| Day | Date (WIB) | Time |
+|---|---|---|
+| 1 | Dec 1 | |
