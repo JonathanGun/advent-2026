@@ -206,13 +206,13 @@
       "category": "sec",
       "schedule": {
         "type": "daily",
-        "start": "2026-12-01",
+        "start": "2026-12-02",
         "count": 25,
-        "time": "07:00",
+        "time": "03:00",
         "parts": 1
       },
       "format": "Daily",
-      "note": "Midnight UTC. Day count assumed from 2025.",
+      "note": "First challenge opens Dec 2 at 03:00 WIB; later days assumed at the same time. Day count assumed from 2025.",
       "assumed": true,
       "done": []
     },

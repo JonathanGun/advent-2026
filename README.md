@@ -24,7 +24,7 @@ All times are Jakarta time (WIB, UTC+7).
 | [Advent of DevOps](https://devops-daily.com/advent-of-devops) | DevOps & DB | Dec 1 – Dec 25 | not stated | [0/25](advent-of-devops/) | ☐ |
 | [Advent of Postgres](https://devops-daily.com/advent-of-postgres) | DevOps & DB | Dec 1 – Dec 24 | 07:00 | [0/24](advent-of-postgres/) | ☐ |
 | [ML Security Advent Calendar](https://adventcalendar.mlsecurityhub.com/) | Security / CTF | Dec 1 – Dec 24 | not stated | [0/24](ml-security-advent/) | ☐ |
-| [Flagvent](https://flagvent.org/) * | Security / CTF | Dec 1 – Dec 25 | 07:00 | [0/25](flagvent/) | ☐ |
+| [Flagvent](https://flagvent.org/) * | Security / CTF | Dec 2 – Dec 26 | 03:00 | [0/25](flagvent/) | ☐ |
 | [Advent of Chess](https://www.adventofchess.com/) | Math & chess | Dec 1 – Dec 24 | 06:00 | [0/24](advent-of-chess/) | ☐ |
 | [MATH+ Mathekalender](https://www.mathekalender.de/wp/) | Math & chess | Dec 1 – Dec 24 | 22:00 | [0/24](mathekalender/) | ☐ |
 | [C# Advent](https://csadvent.christmas/) | Reading | Dec 1 – Dec 25 | 12:00 | [0/25](csharp-advent/) | ☐ |
