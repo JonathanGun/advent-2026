@@ -12,4 +12,6 @@ Puzzle text and inputs are not included here, because the creator asks people no
 
 ## Progress
 
-Nothing yet.
+| Day | Date (WIB) | Time |
+|---|---|---|
+| 1 | Dec 1 | |

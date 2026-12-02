@@ -10,4 +10,6 @@ Finish all 24 for a badge.
 
 ## Progress
 
-Nothing yet.
+| Day | Date (WIB) | Time |
+|---|---|---|
+| 1 | Dec 1 | |

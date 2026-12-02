@@ -10,4 +10,6 @@ Track 1 of MathMap advent.
 
 ## Progress
 
-Nothing yet.
+| Day | Date (WIB) | Time |
+|---|---|---|
+| 1 | Dec 1 | |

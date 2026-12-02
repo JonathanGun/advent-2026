@@ -25,7 +25,9 @@
       "format": "12 days, 2 parts each",
       "note": "Unlocks at midnight US Eastern. Day count assumed from 2025.",
       "assumed": true,
-      "done": []
+      "done": [
+        1
+      ]
     },
     {
       "id": "ai-advent-challenge",
@@ -304,7 +306,8 @@
       "note": "Opens at midnight in your own time zone. Missed doors stay open.",
       "assumed": false,
       "done": [
-        1
+        1,
+        2
       ]
     },
     {
@@ -339,7 +342,9 @@
       "format": "Daily",
       "note": "Finish all 24 for a badge.",
       "assumed": false,
-      "done": []
+      "done": [
+        1
+      ]
     },
     {
       "id": "holiday-hoopla",
@@ -421,7 +426,9 @@
       "format": "Daily",
       "note": "Unlocks at midnight; time zone not stated.",
       "assumed": false,
-      "done": []
+      "done": [
+        1
+      ]
     },
     {
       "id": "mathmap-waiting-for-new-year",

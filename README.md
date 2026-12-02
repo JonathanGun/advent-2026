@@ -9,11 +9,11 @@ All times are Jakarta time (WIB, UTC+7).
 ## Progress
 
 <!-- progress:start -->
-**3/461** days done · **0/26** events finished
+**7/461** days done · **0/26** events finished
 
 | Event | Category | Dates (WIB) | Release (WIB) | Progress | Status |
 |---|---|---|---|---|---|
-| [Advent of Code](https://adventofcode.com/) * | Coding | Dec 1 – Dec 12 | 12:00 | [0/12](advent-of-code/) | ☐ |
+| [Advent of Code](https://adventofcode.com/) * | Coding | Dec 1 – Dec 12 | 12:00 | [1/12](advent-of-code/) | 🟨 |
 | [AI Advent Challenge](https://aiadventchallenge.com/) | AI & ML | Dec 1 – Dec 25 | not stated | [0/25](ai-advent-challenge/) | ☐ |
 | [Advent of Pwn](https://pwn.college/advent-of-pwn) * | Security / CTF | Dec 1 – Dec 12 | 07:00 | [0/12](advent-of-pwn/) | ☐ |
 | [TryHackMe Advent of Cyber](https://tryhackme.com/adventofcyber26) | Security / CTF | Dec 1 – Dec 24 | 23:00 | [0/24](tryhackme-advent-of-cyber/) | ☐ |
@@ -29,14 +29,14 @@ All times are Jakarta time (WIB, UTC+7).
 | [MATH+ Mathekalender](https://www.mathekalender.de/wp/) | Math & chess | Dec 1 – Dec 24 | 22:00 | [0/24](mathekalender/) | ☐ |
 | [C# Advent](https://csadvent.christmas/) | Reading | Dec 1 – Dec 25 | 12:00 | [0/25](csharp-advent/) | ☐ |
 | [F# Advent Calendar](https://sergeytihon.com/fsadvent/) | Reading | Dec 1 – Dec 24 | not stated | [0/24](fsharp-advent/) | ☐ |
-| [GridPuzzles Advent](https://gridpuzzles.app/advent/) | Puzzles | Dec 1 – Dec 24 | 00:00 | [1/24](gridpuzzles-advent/) | 🟨 |
+| [GridPuzzles Advent](https://gridpuzzles.app/advent/) | Puzzles | Dec 1 – Dec 24 | 00:00 | [2/24](gridpuzzles-advent/) | 🟨 |
 | [Puzzle Square JP Advent](https://puzsq.logicpuzzle.app/campaign/advent-calendar/2026) * | Puzzles | Dec 1 – Dec 25 | not stated | [0/25](puzzle-square-jp-advent/) | ☐ |
-| [Tryhard Puzzles Advent](https://tryhardpuzzles.com/advent-calendar) | Puzzles | Dec 1 – Dec 24 | 13:00 | [0/24](tryhard-puzzles-advent/) | ☐ |
+| [Tryhard Puzzles Advent](https://tryhardpuzzles.com/advent-calendar) | Puzzles | Dec 1 – Dec 24 | 13:00 | [1/24](tryhard-puzzles-advent/) | 🟨 |
 | [Holiday Hoopla (Vitamin C Squad)](https://vitamincsquad.com/) | Puzzles | Dec 26 – Dec 31 | — | [0/1](holiday-hoopla/) | ☐ |
 | [NYE 2026: Alphabet Soup](https://puzzlehunt.azurewebsites.net/nye26/play) | Puzzles | Jan 1, 2027 – Jan 8, 2027 | 03:31 | [0/1](nye-2026-alphabet-soup/) | ☐ |
 | [PUZZDLE Advent-ure](https://puzzdle.net/hunts/advent-ure) | Puzzles | Dec 1 – Dec 25 | 19:00 | [0/25](puzzdle-advent-ure/) | ☐ |
 | [ECPH3: Escape Characters](https://ecph.site/) | Puzzles | Dec 5 – Dec 21 | 01:00 | [0/1](ecph-escape-characters/) | ☐ |
-| [MathMap: Waiting for Christmas](https://mathmap.xyz/courses/advent/) | Math & chess | Dec 1 – Dec 24 | not stated | [0/24](mathmap-waiting-for-christmas/) | ☐ |
+| [MathMap: Waiting for Christmas](https://mathmap.xyz/courses/advent/) | Math & chess | Dec 1 – Dec 24 | not stated | [1/24](mathmap-waiting-for-christmas/) | 🟨 |
 | [MathMap: Waiting for New Year](https://mathmap.xyz/courses/advent/) | Math & chess | Dec 8 – Dec 31 | not stated | [0/24](mathmap-waiting-for-new-year/) | ☐ |
 | [SadServers Advent](https://sadservers.com/advent) | DevOps & DB | Dec 1 – Dec 12 | not stated | [0/12](sadservers-advent/) | ☐ |
 

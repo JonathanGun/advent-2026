@@ -13,3 +13,4 @@ Missed doors stay open.
 | Day | Date (WIB) | Time |
 |---|---|---|
 | 1 | Dec 1 | 0:17 |
+| 2 | Dec 2 | |
